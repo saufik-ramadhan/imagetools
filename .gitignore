@@ -1,0 +1,90 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+*.rlib
+*.rmeta
+**/*.rs.bk
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Editor backups
+*.bak
+*.tmp
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-v][a-z]
+[._]sw[a-p]
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.exe
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+*.lnk
+.vs/
+*.pdb
+
+# Debug artifacts
+debug/
+*.dSYM/
+*.su
+*.gch
+*.o
+*.a
+*.so
+*.dylib
+
+# Test coverage
+*.profraw
+*.profdata
+/coverage/
+tarpaulin-report.html
+
+# Runtime artifacts
+*.log
+logs/
+.tmp/
+tmp/
+temp/
+
+# Environment and config files
+.env
+.env.local
+.env.*.local
+
+# IDE temp files
+.metals/
+.bloop/
+
+# Misc
+.history/
+*.orig
+*.rej

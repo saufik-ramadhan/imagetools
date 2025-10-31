@@ -1,0 +1,37 @@
+[package]
+name = "imagetools"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "Terminal-based image editing application with batch cropping support"
+license = "MIT"
+repository = "https://github.com/yourusername/imagetools"
+
+[dependencies]
+# TUI Framework
+ratatui = "0.27"
+crossterm = "0.27"
+
+# Image Processing
+image = "0.24"
+
+# Async Runtime
+tokio = { version = "1", features = ["full"] }
+
+# CLI Arguments
+clap = { version = "4.4", features = ["derive"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+# Error Handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bin]]
+name = "imagetools"
+path = "src/main.rs"
